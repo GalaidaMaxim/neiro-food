@@ -37,4 +37,5 @@ def transform_seria(data):
 
   
 def get_food_names():
+    print(food_names)
     return food_names
