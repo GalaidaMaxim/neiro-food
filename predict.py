@@ -21,8 +21,6 @@ foodNames = get_food_names()
 
 def predictMy(data):
     x = pd.DataFrame([data])
-
-    print(x)
     
     model = tensorflow.keras.models.load_model("./food_model.keras")
     first_row = x.iloc[[0]]
