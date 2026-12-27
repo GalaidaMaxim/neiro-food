@@ -10,5 +10,5 @@ def main():
 
 @app.post("/predict")
 def predict(data: dict = Body(...)):
-    predictMy(data)
-    return {"message": data}
+    items = predictMy(data)
+    return items
